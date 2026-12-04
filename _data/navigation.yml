@@ -14,5 +14,8 @@ main:
   - title: "Talks"
     url: /talks/
 
+  - title: "Competitive Programming"
+    url: /competitive-programming/
+
   - title: "CV"
     url: /cv/
