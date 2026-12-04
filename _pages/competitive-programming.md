@@ -23,12 +23,6 @@ author_profile: true
     </div>
   </li>
   <li class="cp-record">
-    <time class="cp-date" datetime="2024-03">2024.3</time>
-    <div class="cp-result"><strong>Silver Medal</strong>, <em>CCPC Final Contest</em>
-      <div class="cp-ranking">Ranked 19th out of 127 teams.</div>
-    </div>
-  </li>
-  <li class="cp-record">
     <time class="cp-date" datetime="2024-01">2024.1</time>
     <div class="cp-result"><strong>Gold Medal</strong>, <em>ICPC Asia-East Continent Final Contest</em>
       <div class="cp-ranking">Ranked 11th out of 319 teams.</div>
