@@ -11,4 +11,4 @@ I am a PhD student in Computer Science at New York University, where I am fortun
 
 I am currently exploring research directions in large language models, with particular interests in AI alignment and AI for mathematics. My research background is in theoretical computer science, especially online algorithms, scheduling, and graph algorithms.
 
-I loved competing in programming contests. As captain of Willow, I represented Shanghai Jiao Tong University at the 2023 ICPC World Finals in Luxor. Our team also won the 2022 ICPC Hong Kong Regional Contest. I earned 17 gold medals across ICPC and CCPC competitions, including gold at the ICPC Asia East Continent Finals in 2020, 2021, 2022, and 2023 and at the CCPC Finals in 2022 and 2023. What I enjoyed most was how smoothly we worked together as a team.
+I loved competing in programming contests. As captain of Willow, I represented Shanghai Jiao Tong University at the ICPC World Finals in Luxor. Our team also won the 2022 ICPC Hong Kong Regional Contest. What I enjoyed most was how smoothly we worked together as a team. See [Competitive Programming](/competitive-programming/) for the full list of awards.
